@@ -1,0 +1,5 @@
+1. image save
+2. grey convert
+3. show and save
+
+image load 
