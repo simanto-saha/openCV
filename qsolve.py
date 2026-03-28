@@ -12,6 +12,8 @@ if image is not None:
         name = input("name of saving gray image: ")
         image_save = cv2.imwrite(name, gray)
 
+        
+
 
 
 
